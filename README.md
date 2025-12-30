@@ -42,7 +42,7 @@ JABUTA adalah sistem pemesanan hotel berbasis web yang dirancang khusus untuk me
 
 1. **Clone Repository**
    ```bash
-   git clone https://github.com/username/jabuta.git
+   git clone https://github.com/criswando30/jabuta.git
    cd jabuta
    ```
 
@@ -175,9 +175,9 @@ Proyek ini menggunakan lisensi MIT. Lihat file `LICENSE` untuk detail lebih lanj
 
 ## Kontak
 
-- **Developer**: [Nama Anda]
-- **Email**: [email@example.com]
-- **Website**: [https://jabuta.com]
+- **Developer**: Jhon Criswando Situmorang
+- **Email**: criswando30@gmail.com
+- **Website**: https://jabuta.com
 
 ---
 
