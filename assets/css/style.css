@@ -1,0 +1,254 @@
+/* Custom Styles for JABUTA Hotel Booking System */
+
+:root {
+    --gorga-red: #C41E3A;
+    --gorga-black: #1a1a1a;
+    --gorga-gold: #FFFF00;
+    --gorga-white: #F5F5F5;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: var(--gorga-white);
+    color: var(--gorga-black);
+}
+
+/* Footer Styles */
+footer {
+    background-color: var(--gorga-black) !important;
+    color: var(--gorga-white) !important;
+    position: relative;
+    overflow: hidden;
+}
+
+footer .text-light {
+    color: var(--gorga-white) !important;
+}
+
+footer .text-muted {
+    color: #adb5bd !important;
+}
+
+footer .text-gold {
+    color: var(--gorga-gold) !important;
+}
+
+footer a {
+    color: #adb5bd !important;
+    text-decoration: none;
+    transition: all 0.3s;
+}
+
+footer a:hover {
+    color: var(--gorga-gold) !important;
+}
+
+footer .social-links a {
+    transition: all 0.3s;
+}
+
+footer .social-links a:hover {
+    transform: translateY(-3px);
+    color: var(--gorga-gold) !important;
+}
+
+footer hr {
+    border-color: #495057 !important;
+}
+
+/* Gorga Pattern */
+.gorga-pattern {
+    background-image:
+        repeating-linear-gradient(90deg, transparent, transparent 35px, var(--gorga-red) 35px, var(--gorga-red) 36px),
+        repeating-linear-gradient(0deg, transparent, transparent 35px, var(--gorga-red) 35px, var(--gorga-red) 36px);
+    opacity: 0.1;
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    pointer-events: none;
+}
+
+/* Hero Section */
+.hero-section {
+    min-height: 600px;
+    display: flex;
+    align-items: center;
+}
+
+/* Cards */
+.card {
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    transition: all 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+}
+
+/* Buttons */
+.btn {
+    border-radius: 25px;
+    font-weight: 600;
+    transition: all 0.3s;
+}
+
+.btn:hover {
+    transform: translateY(-2px);
+}
+
+/* Custom Button Overrides for Red Theme */
+.btn-primary {
+    background-color: var(--gorga-red);
+    border-color: var(--gorga-red);
+    color: white;
+}
+
+.btn-primary:hover {
+    background-color: #a01830; /* Darker shade of red for hover */
+    border-color: #a01830;
+    color: white;
+}
+
+.btn-outline-primary {
+    border-color: #a01830;
+    color: #a01830;
+    background-color: transparent;
+}
+
+.btn-outline-primary:hover {
+    background-color: var(--gorga-red);
+    border-color: var(--gorga-red);
+    color: white;
+}
+
+/* Form Controls */
+.form-control {
+    border-radius: 8px;
+    border: 2px solid #e9ecef;
+    transition: all 0.3s;
+}
+
+.form-control:focus {
+    border-color: var(--gorga-gold);
+    box-shadow: 0 0 0 0.2rem rgba(212, 175, 55, 0.25);
+}
+
+/* Badges */
+.badge {
+    border-radius: 20px;
+    font-weight: 500;
+}
+
+/* Step Numbers */
+.step-number {
+    width: 60px;
+    height: 60px;
+    background: linear-gradient(135deg, var(--gorga-red), var(--gorga-gold));
+    color: white;
+    border-radius: 50%;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.5rem;
+    font-weight: bold;
+    margin-bottom: 1rem;
+}
+
+/* Hover Effects */
+.hover-card {
+    transition: all 0.3s;
+}
+
+.hover-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 30px rgba(0,0,0,0.2) !important;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .hero-section {
+        height: auto;
+        padding: 100px 0;
+    }
+
+    .display-3 {
+        font-size: 2.5rem;
+    }
+
+    .navbar-brand {
+        font-size: 1.5rem;
+    }
+}
+
+/* DataTables Custom Styling */
+.dataTables_wrapper .dataTables_paginate .paginate_button {
+    padding: 0.375rem 0.75rem;
+    margin: 0 2px;
+    border-radius: 0.375rem;
+    border: 1px solid #dee2e6;
+    background: white;
+    color: #6c757d;
+}
+
+.dataTables_wrapper .dataTables_paginate .paginate_button:hover {
+    background: var(--gorga-gold);
+    color: white;
+    border-color: var(--gorga-gold);
+}
+
+.dataTables_wrapper .dataTables_paginate .paginate_button.current {
+    background: var(--gorga-red);
+    color: white;
+    border-color: var(--gorga-red);
+}
+
+/* Alert Customizations */
+.alert {
+    border-radius: 8px;
+    border: none;
+}
+
+.alert-success {
+    background-color: #d4edda;
+    border-left: 4px solid var(--gorga-gold);
+    color: #155724;
+}
+
+.alert-danger {
+    background-color: #f8d7da;
+    border-left: 4px solid var(--gorga-red);
+    color: #721c24;
+}
+
+.alert-info {
+    background-color: #d1ecf1;
+    border-left: 4px solid var(--gorga-gold);
+    color: #0c5460;
+}
+
+/* Loading Spinner */
+.spinner-border {
+    color: var(--gorga-gold);
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+    width: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: #f1f1f1;
+}
+
+::-webkit-scrollbar-thumb {
+    background: var(--gorga-gold);
+    border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: var(--gorga-red);
+}
